@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+env/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+Tableau temp files
+*.tmp
+.env
