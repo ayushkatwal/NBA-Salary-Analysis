@@ -121,30 +121,6 @@ Statistical Correlation Dashboard
 
 
 ---------------------------------------------------------------------------------------------------------------------
-Project Structure
-
-
-NBA-Salary-Archetype-Analysis/
-│
-├── data/
-│   ├── raw/                 # Raw scraped NBA datasets
-│   └── processed/           # Cleaned and engineered datasets
-│
-├── src/                     # Data scraping and preprocessing scripts
-│
-├── notebooks/               # Clustering, PCA, and exploratory analysis
-│
-├── sql/                     # SQL analysis queries
-│
-├── dashboard/               # Tableau workbook file
-│
-├── requirements.txt         # Python dependencies
-├── README.md                # Project documentation
-└── nba_stats.db             # SQLite database
-      
-
-
----------------------------------------------------------------------------------------------------------------------
 
 Interactive Tableau Public Dashboard:
 
